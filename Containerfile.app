@@ -5,6 +5,8 @@ RUN apt-get update && apt-get install -y \
     git \
     unzip \
     libzip-dev \
+    libicu-dev \
+    libxml2-dev \
     curl \
     gnupg \
     && docker-php-ext-install pdo pdo_mysql zip intl dom xml \

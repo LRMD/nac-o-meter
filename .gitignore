@@ -30,3 +30,4 @@ composer.phar
 .yarn/sdks
 .yarn/versions
 repomix-output.txt
+.config
