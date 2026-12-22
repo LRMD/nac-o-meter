@@ -1,10 +1,15 @@
 {
     "devDependencies": {
+        "@babel/core": "^7.17.0",
+        "@babel/preset-env": "^7.17.0",
         "@hotwired/stimulus": "^3.0.0",
-        "@symfony/stimulus-bridge": "^3.2.3",
+        "@symfony/stimulus-bridge": "^4.0.3",
         "@symfony/ux-chartjs": "file:vendor/symfony/ux-chartjs/assets",
-        "@symfony/webpack-encore": "^2.1.0",
+        "@symfony/webpack-encore": "^4.4.0",
+        "babel-loader": "^8.2.5",
         "chart.js": "^3.4.1",
+        "webpack": "^5.72.0",
+        "webpack-cli": "^5.0.1",
         "webpack-notifier": "^1.15.0"
     },
     "license": "UNLICENSED",
@@ -18,5 +23,11 @@
     "dependencies": {
         "ol": "^7.5.2"
     },
-    "packageManager": "yarn@3.2.2"
+    "packageManager": "yarn@3.2.2",
+    "resolutions": {
+        "serialize-javascript": "^7.0.3",
+        "webpack-dev-middleware": "^8.8.0",
+        "css-what": "^8.1.0",
+        "uuid": "^14.0.3"
+    }
 }
