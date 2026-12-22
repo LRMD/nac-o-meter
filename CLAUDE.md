@@ -27,7 +27,7 @@ podman compose exec -w /app app php bin/phpunit --filter RulesControllerTest
 podman compose exec -w /app app php bin/phpunit --filter testRulesPageEnglish
 
 # Self-contained test stack (own MariaDB with lyac_test database)
-podman-compose -f compose-test.yaml up
+podman-compose -f compose-test.yaml up --abort-on-container-exit # stops stack when test container exits
 
 # Clear cache — prefer a hard wipe: stale compiled Twig templates have
 # survived cache:clear after vendor upgrades
